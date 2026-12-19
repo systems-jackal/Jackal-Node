@@ -75,3 +75,7 @@ When a graceful `FIN` exchange cannot happen, TCP uses `RST` (Reset) segments to
 - **Kernel `RST` response:** If the remote peer sends a segment to a closed or non-existent socket, the receiving kernel responds with a `RST` packet to signal that the endpoint cannot accept traffic on that connection.
 - **Sender behavior and unacknowledged data:** When the sender receives `RST`, its kernel immediately tears down the local socket and returns a reset error (such as `ECONNRESET` / "connection reset by peer"). Any unacknowledged data in flight may have been discarded before the application processed it.
 - **Middlebox and firewall `RST`s:** Firewalls, middleboxes, or security appliances can send `RST` packets to one or both sides to drop a session mid-stream—for instance, due to idle state timeouts, policy blocks, or connection tracking limits.
+
+**Practical Session of establishing connection by using Go's Standard Library.**
+---
+[`Go-Net-Systems/Havoc-Arena/TCP-SERVER/`](./Go-Net-Systems/Havoc-Arena/TCP-SERVER/) — Binding, Listening for, and Accepting Connections.
