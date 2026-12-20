@@ -77,6 +77,7 @@ When a graceful `FIN` exchange cannot happen, TCP uses `RST` (Reset) segments to
 - **Middlebox and firewall `RST`s:** Firewalls, middleboxes, or security appliances can send `RST` packets to one or both sides to drop a session mid-stream—for instance, due to idle state timeouts, policy blocks, or connection tracking limits.
 
 **Practical Session of establishing connection by using Go's Standard Library.**
+---
 [`Practical Documentation TCP-SESSION`](https://github.com/systems-jackal/Jackal-Node/blob/main/Go-Net-Systems/Havoc-Arena/TCP-SESSION/README.md)
 ---
 [`TCP-SERVER`](https://github.com/systems-jackal/Jackal-Node/tree/main/Go-Net-Systems/Havoc-Arena/TCP-SESSION/TCP-SERVER)
