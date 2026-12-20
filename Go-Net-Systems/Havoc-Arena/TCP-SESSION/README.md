@@ -78,7 +78,7 @@ When a graceful `FIN` exchange cannot happen, TCP uses `RST` (Reset) segments to
 
 **Practical Session of establishing connection by using Go's Standard Library.**
 ---
-[`TCP SESSION`](https://github.com/systems-jackal/Jackal-Node/tree/main/Go-Net-Systems/Havoc-Arena/TCP-SESSION) — `(TCP SERVER)Binding, Listening for, and Accepting Connections` | `(TCP CLIENT) Socket, Binding, Dialing, Connecting`
+[`TCP SESSION`](https://github.com/systems-jackal/Jackal-Node/tree/main/Go-Net-Systems/Havoc-Arena/TCP-SESSION) — `(TCP SERVER)Socket, Binding, Listening for, and Accepting Connections` | `(TCP CLIENT) Socket, Binding, Dialing, Connecting`
 
 ## TCP CLIENT ESTABLISHING A CONNECTION WITH THE SERVER
 Here we have a client dialing to the server, initaiting a connection with the listening port of the server.
