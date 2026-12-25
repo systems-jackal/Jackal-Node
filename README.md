@@ -1,20 +1,10 @@
-# Network and Systems Programming with Go
+# Secure Network and Systems Programming with Go
 
 This repository documents my learning journey into network and systems programming within the **Go** ecosystem, featuring hands-on experiments and protocol write-ups.
 
-## Repository Structure
 
-```text
-Jackal-Node/
-├── Go-Net-Systems/
-│   ├── Havoc-Arena/
-│   └── Write-Ups/
-│       └── TCP-SESSION.md
-└── README.md
-```
 
-- [`Go-Net-Systems/Write-Ups/TCP-SESSION.md`](./Go-Net-Systems/Write-Ups/TCP-SESSION.md) — TCP handshake, sequence/acknowledgment numbers, sliding window flow control, and connection teardown notes
-- [`Go-Net-Systems/Havoc-Arena/`](./Go-Net-Systems/Havoc-Arena/) — Go network and systems programming implementations and exercises
+- [`TCP-SESSION`](./Go-Net-Systems/Havoc-Arena/TCP-SESSION/README.md)
 
 ## Reference Books & Guides
 
